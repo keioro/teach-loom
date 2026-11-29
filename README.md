@@ -24,6 +24,3 @@ Continue with `next lesson`, `continue`, or `review`.
 
 ### Credits
 Inspired by [Matt Pocock's /teach](https://aihero.dev/skills-teach) and [Concept Loom](https://github.com/Zproger/ConceptLoom).
-
-### License
-MIT
